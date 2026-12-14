@@ -1,0 +1,3 @@
+IF DB_ID('CineBookDB') IS NULL
+    CREATE DATABASE CineBookDB;
+GO
